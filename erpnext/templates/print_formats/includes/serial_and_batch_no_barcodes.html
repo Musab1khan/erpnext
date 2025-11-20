@@ -1,0 +1,41 @@
+<table class="table table-bordered">
+	<tbody>
+		<tr>
+			<th>No</th>
+			<th>Item Name</th>
+			<th>Batch No Barcodes</th>
+			<th>Serial No Barcodes</th>
+		</tr>
+		{%- for row in doc.items -%}
+			<tr>
+				<td>{{ row.idx }}</td>
+				<td>{{ row.item_name }}</td>
+				{% set bundle_data = frappe.get_all(
+					'Serial and Batch Entry',
+					fields=['batch_no','serial_no'],
+					filters={'parent': row.serial_and_batch_bundle}
+				) %}
+				{% for d in bundle_data %}
+					<td>
+						{% if d.batch_no %}
+							<svg class="batch_no" jsbarcode-value="{{ d.batch_no }}"  jsbarcode-height="40"></svg>
+						{% endif %}
+					</td>
+					<td>
+						{% if d.serial_no %}
+							<svg class="serial_no" jsbarcode-value="{{ d.serial_no }}"  jsbarcode-height="40"></svg>
+						{% endif %}
+					</td>
+				{% endfor %}
+			</tr>
+		{%- endfor -%}
+	</tbody>
+</table>
+
+<script src="https://cdn.jsdelivr.net/npm/jsbarcode@3.11.5/dist/JsBarcode.all.min.js"></script>
+<script>
+	document.addEventListener('DOMContentLoaded', function() {
+		JsBarcode('.batch_no').init();
+		JsBarcode('.serial_no').init();
+	});
+</script>
