@@ -123,6 +123,14 @@ class StockEntry(StockController, SubcontractingInwardController):
 		pick_list: DF.Link | None
 		posting_date: DF.Date | None
 		posting_time: DF.Time | None
+		print_barcode_color: DF.Color | None
+		print_font_for_barcode: DF.Literal["Helvetica", "Arial", "Verdana", "sans-serif", "Tahoma", "Times", "Consolas"]
+		print_font_size_for_barcode: DF.Int
+		print_height_for_barcode: DF.Int
+		print_item_cost_for_barcode: DF.Check
+		print_item_name_for_barcode: DF.Check
+		print_serial_or_batch_number_for_barcode: DF.Check
+		print_width_for_barcode: DF.Int
 		process_loss_percentage: DF.Percent
 		process_loss_qty: DF.Float
 		project: DF.Link | None

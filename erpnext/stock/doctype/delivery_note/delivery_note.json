@@ -151,6 +151,14 @@
   "letter_head",
   "print_without_amount",
   "group_same_items",
+  "print_serial_or_batch_number_for_barcode",
+  "print_item_name_for_barcode",
+  "print_item_cost_for_barcode",
+  "print_font_for_barcode",
+  "print_font_size_for_barcode",
+  "print_height_for_barcode",
+  "print_width_for_barcode",
+  "print_barcode_color",
   "column_break_88",
   "select_print_heading",
   "language",
@@ -1427,13 +1435,73 @@
    "label": "Item Wise Tax Details",
    "no_copy": 1,
    "options": "Item Wise Tax Detail"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "1",
+   "fieldname": "print_serial_or_batch_number_for_barcode",
+   "fieldtype": "Check",
+   "label": "Print serial or batch number for barcode"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "print_item_name_for_barcode",
+   "fieldtype": "Check",
+   "label": "Print item name for barcode"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "print_item_cost_for_barcode",
+   "fieldtype": "Check",
+   "label": "Print item cost for barcode"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "Helvetica",
+   "fieldname": "print_font_for_barcode",
+   "fieldtype": "Select",
+   "label": "Print font for barcode",
+   "options": "Helvetica\nArial\nVerdana\nsans-serif\nTahoma\nTimes\nConsolas"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "12",
+   "fieldname": "print_font_size_for_barcode",
+   "fieldtype": "Int",
+   "label": "Print font size for barcode",
+   "non_negative": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "40",
+   "fieldname": "print_height_for_barcode",
+   "fieldtype": "Int",
+   "label": "Print height for barcode",
+   "non_negative": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "2",
+   "fieldname": "print_width_for_barcode",
+   "fieldtype": "Int",
+   "label": "Print width for barcode",
+   "non_negative": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "#000000",
+   "fieldname": "print_barcode_color",
+   "fieldtype": "Color",
+   "label": "Print color for barcode"
   }
  ],
  "icon": "fa fa-truck",
  "idx": 146,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-08-04 19:20:47.724218",
+ "modified": "2025-11-26 18:18:05.926334",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Delivery Note",

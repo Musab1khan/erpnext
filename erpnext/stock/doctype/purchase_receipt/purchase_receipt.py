@@ -103,6 +103,14 @@ class PurchaseReceipt(BuyingController):
 		posting_time: DF.Time
 		price_list_currency: DF.Link | None
 		pricing_rules: DF.Table[PricingRuleDetail]
+		print_barcode_color: DF.Color | None
+		print_font_for_barcode: DF.Literal["Helvetica", "Arial", "Verdana", "sans-serif", "Tahoma", "Times", "Consolas"]
+		print_font_size_for_barcode: DF.Int
+		print_height_for_barcode: DF.Int
+		print_item_cost_for_barcode: DF.Check
+		print_item_name_for_barcode: DF.Check
+		print_serial_or_batch_number_for_barcode: DF.Check
+		print_width_for_barcode: DF.Int
 		project: DF.Link | None
 		range: DF.Data | None
 		rejected_warehouse: DF.Link | None

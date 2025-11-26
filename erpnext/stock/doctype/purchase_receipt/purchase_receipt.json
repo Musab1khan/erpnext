@@ -137,6 +137,14 @@
   "printing_settings",
   "letter_head",
   "group_same_items",
+  "print_serial_or_batch_number_for_barcode",
+  "print_item_name_for_barcode",
+  "print_item_cost_for_barcode",
+  "print_font_for_barcode",
+  "print_font_size_for_barcode",
+  "print_height_for_barcode",
+  "print_width_for_barcode",
+  "print_barcode_color",
   "column_break_97",
   "select_print_heading",
   "language",
@@ -1302,6 +1310,67 @@
    "label": "Item Wise Tax Details",
    "no_copy": 1,
    "options": "Item Wise Tax Detail"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "print_item_name_for_barcode",
+   "fieldtype": "Check",
+   "label": "Print item name for barcode"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "0",
+   "fieldname": "print_item_cost_for_barcode",
+   "fieldtype": "Check",
+   "label": "Print item cost for barcode"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "2",
+   "fieldname": "print_width_for_barcode",
+   "fieldtype": "Int",
+   "label": "Print width for barcode",
+   "non_negative": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "40",
+   "fieldname": "print_height_for_barcode",
+   "fieldtype": "Int",
+   "label": "Print height for barcode",
+   "non_negative": 1
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "Helvetica",
+   "fieldname": "print_font_for_barcode",
+   "fieldtype": "Select",
+   "label": "Print font for barcode",
+   "options": "Helvetica\nArial\nVerdana\nsans-serif\nTahoma\nTimes\nConsolas"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "1",
+   "fieldname": "print_serial_or_batch_number_for_barcode",
+   "fieldtype": "Check",
+   "label": "Print serial or batch number for barcode"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "#000000",
+   "fieldname": "print_barcode_color",
+   "fieldtype": "Color",
+   "label": "Print color for barcode"
+  },
+  {
+   "allow_on_submit": 1,
+   "default": "12",
+   "fieldname": "print_font_size_for_barcode",
+   "fieldtype": "Int",
+   "label": "Print font size for barcode",
+   "non_negative": 1,
+   "options": "Helvetica"
   }
  ],
  "grid_page_length": 50,
@@ -1309,7 +1378,7 @@
  "idx": 261,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-11-12 19:53:48.173096",
+ "modified": "2025-11-26 18:17:30.100779",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Purchase Receipt",
@@ -1380,4 +1449,3 @@
  "title_field": "title",
  "track_changes": 1
 }
-
