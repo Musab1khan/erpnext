@@ -124,7 +124,7 @@ class StockEntry(StockController, SubcontractingInwardController):
 		posting_date: DF.Date | None
 		posting_time: DF.Time | None
 		print_barcode_color: DF.Color | None
-		print_font_for_barcodes: DF.Literal["Helvetica, Arial, sans-serif", "Arial, sans-serif", "Verdana, sans-serif", "Tahoma, sans-serif", "\"Times New Roman\", Times, serif", "\"Roboto\", sans-serif", "\"Lato\", sans-serif", "Consolas, Helvetica, Arial, sans-serif"]
+		print_font_for_barcode: DF.Literal["Helvetica, Arial, sans-serif", "Arial, sans-serif", "Verdana, sans-serif", "Tahoma, sans-serif", "\"Times New Roman\", Times, serif", "\"Roboto\", sans-serif", "\"Lato\", sans-serif", "Consolas, Helvetica, Arial, sans-serif"]
 		print_font_size_for_barcodes: DF.Int
 		print_height_for_barcode: DF.Int
 		print_item_cost_for_barcode: DF.Check

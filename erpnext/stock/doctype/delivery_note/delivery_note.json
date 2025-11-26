@@ -155,7 +155,7 @@
   "print_item_name_for_barcode",
   "print_item_cost_for_barcode",
   "print_font_for_barcodes",
-  "print_font_size_for_barcodes",
+  "print_font_size_for_barcode",
   "print_height_for_barcode",
   "print_width_for_barcode",
   "print_barcode_color",
@@ -1468,23 +1468,26 @@
   {
    "allow_on_submit": 1,
    "default": "12",
-   "fieldname": "print_font_size_for_barcodes",
+   "fieldname": "print_font_size_for_barcode",
    "fieldtype": "Int",
-   "label": "Print font size for barcodes"
+   "label": "Print font size for barcode",
+   "non_negative": 1
   },
   {
    "allow_on_submit": 1,
    "default": "40",
    "fieldname": "print_height_for_barcode",
    "fieldtype": "Int",
-   "label": "Print height for barcode"
+   "label": "Print height for barcode",
+   "non_negative": 1
   },
   {
    "allow_on_submit": 1,
    "default": "2",
    "fieldname": "print_width_for_barcode",
    "fieldtype": "Int",
-   "label": "Print width for barcode"
+   "label": "Print width for barcode",
+   "non_negative": 1
   },
   {
    "allow_on_submit": 1,
@@ -1498,7 +1501,7 @@
  "idx": 146,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-11-26 11:27:53.828773",
+ "modified": "2025-11-26 11:43:49.889049",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Delivery Note",
