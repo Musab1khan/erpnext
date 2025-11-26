@@ -749,11 +749,11 @@
   },
   {
    "allow_on_submit": 1,
-   "default": "Helvetica, Arial, sans-serif",
+   "default": "Helvetica",
    "fieldname": "print_font_for_barcode",
    "fieldtype": "Select",
    "label": "Print font for barcode",
-   "options": "Helvetica, Arial, sans-serif\nArial, sans-serif\nVerdana, sans-serif\nTahoma, sans-serif\n\"Times New Roman\", Times, serif\n\"Roboto\", sans-serif\n\"Lato\", sans-serif\nConsolas, Helvetica, Arial, sans-serif"
+   "options": "Helvetica\nArial\nVerdana\nsans-serif\nTahoma\nTimes\nConsolas"
   },
   {
    "allow_on_submit": 1,
@@ -793,7 +793,7 @@
  "index_web_pages_for_search": 1,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-11-26 11:44:16.299566",
+ "modified": "2025-11-26 18:18:35.153837",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Stock Entry",

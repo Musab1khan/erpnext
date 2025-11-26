@@ -154,7 +154,7 @@
   "print_serial_or_batch_number_for_barcode",
   "print_item_name_for_barcode",
   "print_item_cost_for_barcode",
-  "print_font_for_barcodes",
+  "print_font_for_barcode",
   "print_font_size_for_barcode",
   "print_height_for_barcode",
   "print_width_for_barcode",
@@ -1459,11 +1459,11 @@
   },
   {
    "allow_on_submit": 1,
-   "default": "Helvetica, Arial, sans-serif",
-   "fieldname": "print_font_for_barcodes",
+   "default": "Helvetica",
+   "fieldname": "print_font_for_barcode",
    "fieldtype": "Select",
    "label": "Print font for barcode",
-   "options": "Helvetica, Arial, sans-serif\nArial, sans-serif\nVerdana, sans-serif\nTahoma, sans-serif\n\"Times New Roman\", Times, serif\n\"Roboto\", sans-serif\n\"Lato\", sans-serif\nConsolas, Helvetica, Arial, sans-serif"
+   "options": "Helvetica\nArial\nVerdana\nsans-serif\nTahoma\nTimes\nConsolas"
   },
   {
    "allow_on_submit": 1,
@@ -1501,7 +1501,7 @@
  "idx": 146,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-11-26 11:43:49.889049",
+ "modified": "2025-11-26 18:18:05.926334",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Delivery Note",

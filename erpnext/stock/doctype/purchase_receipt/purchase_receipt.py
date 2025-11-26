@@ -104,7 +104,7 @@ class PurchaseReceipt(BuyingController):
 		price_list_currency: DF.Link | None
 		pricing_rules: DF.Table[PricingRuleDetail]
 		print_barcode_color: DF.Color | None
-		print_font_for_barcode: DF.Literal["Helvetica, Arial, sans-serif", "Arial, sans-serif", "Verdana, sans-serif", "Tahoma, sans-serif", "\"Times New Roman\", Times, serif", "\"Roboto\", sans-serif", "\"Lato\", sans-serif", "Consolas, Helvetica, Arial, sans-serif"]
+		print_font_for_barcode: DF.Literal["Helvetica", "Arial", "Verdana", "sans-serif", "Tahoma", "Times", "Consolas"]
 		print_font_size_for_barcode: DF.Int
 		print_height_for_barcode: DF.Int
 		print_item_cost_for_barcode: DF.Check

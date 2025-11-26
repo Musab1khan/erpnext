@@ -1343,11 +1343,11 @@
   },
   {
    "allow_on_submit": 1,
-   "default": "Helvetica, Arial, sans-serif",
-   "fieldname": "print_font_for_barcodes",
+   "default": "Helvetica",
+   "fieldname": "print_font_for_barcode",
    "fieldtype": "Select",
-   "label": "Print font for barcodes",
-   "options": "Helvetica, Arial, sans-serif\nArial, sans-serif\nVerdana, sans-serif\nTahoma, sans-serif\n\"Times New Roman\", Times, serif\n\"Roboto\", sans-serif\n\"Lato\", sans-serif\nConsolas, Helvetica, Arial, sans-serif"
+   "label": "Print font for barcode",
+   "options": "Helvetica\nArial\nVerdana\nsans-serif\nTahoma\nTimes\nConsolas"
   },
   {
    "allow_on_submit": 1,
@@ -1369,7 +1369,8 @@
    "fieldname": "print_font_size_for_barcode",
    "fieldtype": "Int",
    "label": "Print font size for barcode",
-   "non_negative": 1
+   "non_negative": 1,
+   "options": "Helvetica"
   }
  ],
  "grid_page_length": 50,
@@ -1377,7 +1378,7 @@
  "idx": 261,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-11-26 11:44:48.672855",
+ "modified": "2025-11-26 18:17:30.100779",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Purchase Receipt",
