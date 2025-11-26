@@ -1458,9 +1458,12 @@
    "label": "Print item cost for barcode"
   },
   {
+   "allow_on_submit": 1,
+   "default": "Helvetica, Arial, sans-serif",
    "fieldname": "print_font_for_barcodes",
    "fieldtype": "Select",
-   "label": "Print font for barcode"
+   "label": "Print font for barcode",
+   "options": "Helvetica, Arial, sans-serif\nArial, sans-serif\nVerdana, sans-serif\nTahoma, sans-serif\n\"Times New Roman\", Times, serif\n\"Roboto\", sans-serif\n\"Lato\", sans-serif\nConsolas, Helvetica, Arial, sans-serif"
   },
   {
    "allow_on_submit": 1,
@@ -1495,7 +1498,7 @@
  "idx": 146,
  "is_submittable": 1,
  "links": [],
- "modified": "2025-11-26 10:44:20.683630",
+ "modified": "2025-11-26 11:27:53.828773",
  "modified_by": "Administrator",
  "module": "Stock",
  "name": "Delivery Note",
