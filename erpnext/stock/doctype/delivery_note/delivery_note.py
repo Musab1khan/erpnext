@@ -109,6 +109,14 @@ class DeliveryNote(SellingController):
 		posting_time: DF.Time
 		price_list_currency: DF.Link
 		pricing_rules: DF.Table[PricingRuleDetail]
+		print_barcode_color: DF.Color | None
+		print_font_for_barcodes: DF.Literal[None]
+		print_font_size_for_barcodes: DF.Int
+		print_height_for_barcode: DF.Int
+		print_item_cost_for_barcode: DF.Check
+		print_item_name_for_barcode: DF.Check
+		print_serial_or_batch_number_for_barcode: DF.Check
+		print_width_for_barcode: DF.Int
 		print_without_amount: DF.Check
 		project: DF.Link | None
 		represents_company: DF.Link | None
